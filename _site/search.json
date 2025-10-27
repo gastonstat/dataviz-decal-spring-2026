@@ -1,0 +1,405 @@
+[
+  {
+    "objectID": "license.html",
+    "href": "license.html",
+    "title": "License",
+    "section": "",
+    "text": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International\nThis work © 2024 by Rory Powell and Gaston Sanchez is licensed under CC BY-NC-SA 4.0\n\n\n\nShare: copy and redistribute the material in any medium or format.\nAdapt: remix, transform, and build upon the material.\nThe licensor cannot revoke these freedoms as long as you follow the license terms.\n\n\n\n\n\nAttribution: You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial: You may not use the material for commercial purposes.\nShareAlike: If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.\nNo additional restrictions: You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\nFor more information, see CC BY-NC-SA 4.0"
+  },
+  {
+    "objectID": "license.html#cc-by-nc-sa-4.0",
+    "href": "license.html#cc-by-nc-sa-4.0",
+    "title": "License",
+    "section": "",
+    "text": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International\nThis work © 2024 by Rory Powell and Gaston Sanchez is licensed under CC BY-NC-SA 4.0\n\n\n\nShare: copy and redistribute the material in any medium or format.\nAdapt: remix, transform, and build upon the material.\nThe licensor cannot revoke these freedoms as long as you follow the license terms.\n\n\n\n\n\nAttribution: You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial: You may not use the material for commercial purposes.\nShareAlike: If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.\nNo additional restrictions: You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\nFor more information, see CC BY-NC-SA 4.0"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This is the website for the Spring-2026 DeCal course Principles of Data Visualization with R.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#motivation",
+    "href": "about.html#motivation",
+    "title": "About",
+    "section": "Motivation",
+    "text": "Motivation\nData visualization is an ever-present element for anyone who works with data, whether in business, science, education, politics, or any other field.\nAs data visualization expert Donna Wong says:\n\n“The ability to create effective charts and graphs has become almost as indispensable as good writing.”\n\nThe good news is that, nowadays, making graphics, plots, diagrams, charts, etc has become incredibly easy. However, data visualization is not just about knowing how to use tools or software to produce a graphic. Quoting Donna Wong again:\n\n“With computer technology, anyone can create graphics, but few of us know how to do it well.”\n\nData visualization is also about having a critical mindset, and acquiring the training not just to produce effective graphics, but also to learn how to assess a visual display of data.\nTo us, data visualization entails both the production as well as the consumption of graphics. Those of us who deal with data, sooner or later have to produce charts and graphs, and we have to be prepared to do this task effectively. Likewise, some of us will have to create graphics on a constant basis, some periodically, and some very rarely. However, all of us will be consuming visual displays of data. Therefore, we also need to be able to critically assess a graphic, and also know how to do it well.\nIn summary, our aim is to provide students the fundamental principles to:\n\nProduce effective graphics, and\nAssess the effectiveness of a visual display of data.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "units/unit08.html",
+    "href": "units/unit08.html",
+    "title": "8) Design II",
+    "section": "",
+    "text": "📋 About\nTBD\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nGoal 1.\nGoal 2.\nGoal 3.\n\n\n\n\n🌠 Slides\nAnalytical Patterns (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "8) Design II"
+    ]
+  },
+  {
+    "objectID": "units/unit07.html",
+    "href": "units/unit07.html",
+    "title": "7) Design I",
+    "section": "",
+    "text": "📖 About\nWhat things should you pay attention when looking at a graphic?\nHow can you make a graphic less distracting from the data being represented?\nIn this unit we talk about the so-called Data-Ink ratio (proposed by Edward Tufte) which is the proportion of ink (or pixels) that is used to present actual data compared to the total amount of ink (or pixels) used in the entire display.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nExplain the concept of Data-to-Ink ratio\nBe able to suggest modifications for increasing the data-ink ratio in a graphic\n\n\n\n\n🌠 Slides\nData-Ink Ratio (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "7) Design I"
+    ]
+  },
+  {
+    "objectID": "units/unit04.html",
+    "href": "units/unit04.html",
+    "title": "4) Specifying Colors I",
+    "section": "",
+    "text": "📖 About\nA big aspect of any visual display has to do with color, which involves two major aspects:\n\nSpecification of colors, and\nUse of colors (encoding data with color).\n\nIn this unit and the next one, we’ll talk about how can we specify—in a computational sense—a certain color. In other words: How do we tell a computer program what kind of color we want to use? The answer to this question is given by Color Models, and their associated color spaces (or geometric volumes).\nThe topic of this unit is the so-called RGB (Red-Green-Blue) Color Model. Also, we describe the geometric space of such color model, as well as the use of hexadecimal notation for expressing RGB values.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nExplain the Trichromatic theory of color vision.\nExplain how to specify colors under the RGB color model.\nDescribe the geometric space associated to the RGB model.\nIndicate how to use hexadecimal notation to express RGB values.\nDescribe what the alpha value (or alpha channel) is used for.\n\n\n\n\n🌠 Slides\nTrichromatic Theory (google slides)\nRGB Color Model (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "4) Specifying Colors I"
+    ]
+  },
+  {
+    "objectID": "units/unit01.html",
+    "href": "units/unit01.html",
+    "title": "1) Surrounded by Graphics",
+    "section": "",
+    "text": "📋 About\nIn this unit, we review an assortment of data visualizations that we may get exposed to—almost—on a daily basis.\nWe’ll describe the type of graphics, introduce some basic vocabulary, talk about the types of variables visually encoded. Also, you’ll have the opportunity to look for a handful of data visualizations about your data.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nFamiliarize yourself with the vocabulary of graphical elements (e.g. geoms, labels, annotations, grid lines, axes, tick marks, facets, etc).\nThink about the structure of a hypothetical data table behind a given graphic.\nIdentify the type of variable(s) visually encoded in a graphic (e.g. quantitative, qualitative).\n\n\n\n\n🌠 Slides\nBasic examples, graphics vocabulary (google slides)\n\n\n\n💻 Code\nGetting started with \"ggplot2\"\n\nqmd notebook file\nhtml file\n\n\n\n\n📖 Assignment\nHW 1\nReading: The Age That Women Have Babies: How a Gap Divides America by Quoctrung Bui and Claire Cain Miller (Aug-4, 2018, New York Times)\nhttps://www.nytimes.com/interactive/2018/08/04/upshot/up-birth-age-gap.html",
+    "crumbs": [
+      "Units",
+      "1) Surrounded by Graphics"
+    ]
+  },
+  {
+    "objectID": "units/unit02.html",
+    "href": "units/unit02.html",
+    "title": "2) Grammar of Graphics I",
+    "section": "",
+    "text": "📋 About\nIn this unit you’ll get introduced to the \"ggplot2\" system for making graphics.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nProduce simple exploratory graphics with functions from \"ggplot2\".\nDescribe the notion of “layers” and how to use them for making a graphic with \"ggplot2\".\nExplain the difference between mappings and settings.\nDescribe the purpose of the aesthetic mapping function aes().\n\n\n\n\n🌠 Slides\nA Grammar of Graphics (google slides)\n\n\n\n💻 Code\nBasic graphics with \"ggplot2\"\n\nqmd notebook file\nhtml file\n\n\n\n\n📖 Assignment\nReading: The Age That Women Have Babies: How a Gap Divides America by Quoctrung Bui and Claire Cain Miller (Aug-4, 2018, New York Times)\nhttps://www.nytimes.com/interactive/2018/08/04/upshot/up-birth-age-gap.html",
+    "crumbs": [
+      "Units",
+      "2) Grammar of Graphics I"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Principles of Data Visualization",
+    "section": "",
+    "text": "This is the website for the Spring-2026 DeCal course Principles of Data Visualization at UC Berkeley.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#calendar",
+    "href": "index.html#calendar",
+    "title": "Principles of Data Visualization",
+    "section": "Calendar",
+    "text": "Calendar\nTentative calendar subject to change.\n\n\n\nWeek\nContent\nHW\n\n\n\n\n1\n1) Welcome and Introduction\nnone\n\n\n2\n2) The Grammar of Graphics\nHW 1\n\n\n3\n3) Data Types and Chart Selection\nHW 2\n\n\n4\n4) Trichromatic Color Theory and RGB Model\nHW 3\n\n\n5\n5) Opponent Color Theory and Cylindrical Models\nHW 4\n\n\n6\n6) Use of Color in Data Visualization\nHW 5\n\n\n7\n7) Design Considerations I\nHW 6\n\n\n8\n8) Design Considerations II\nHW 7\n\n\n9\n9) Maps I\nHW 8\n\n\n10\n10) Maps II\nHW 9",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "units/unit03.html",
+    "href": "units/unit03.html",
+    "title": "3) Grammar of Graphics II",
+    "section": "",
+    "text": "📋 About\nIn this unit you’ll get introduced to the \"ggplot2\" system for making graphics.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nProduce simple exploratory graphics with functions from \"ggplot2\".\nDescribe the notion of “layers” and how to use them for making a graphic with \"ggplot2\".\nExplain the difference between mappings and settings.\nDescribe the purpose of the aesthetic mapping function aes().\n\n\n\n\n🌠 Slides\nA Grammar of Graphics (google slides)\n\n\n\n💻 Code\nBasic graphics with \"ggplot2\"\n\nqmd notebook file\nhtml file\n\n\n\n\n📖 Assignment\nReading: The Age That Women Have Babies: How a Gap Divides America by Quoctrung Bui and Claire Cain Miller (Aug-4, 2018, New York Times)\nhttps://www.nytimes.com/interactive/2018/08/04/upshot/up-birth-age-gap.html",
+    "crumbs": [
+      "Units",
+      "3) Grammar of Graphics II"
+    ]
+  },
+  {
+    "objectID": "units/unit10.html",
+    "href": "units/unit10.html",
+    "title": "10) TBA",
+    "section": "",
+    "text": "📋 About\nTBD\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nGoal 1.\nGoal 2.\nGoal 3.\n\n\n\n\n🌠 Slides\nTBA (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "10) TBA"
+    ]
+  },
+  {
+    "objectID": "units/unit05.html",
+    "href": "units/unit05.html",
+    "title": "5) Specifying Colors II",
+    "section": "",
+    "text": "📖 About\nLast time we learned about the Trichromatic theory for color vision, and the associated RGB color model and its cubic geometric representation. While the RGB model has very interesting mathematical properties, it does not provide a natural/intuitive way to think about color.\nIn this unit, we discuss another theory for color vision: the so-called Color-Opponent theory. This alternative framework was originally proposed by Karl Ewald Hering in 1892, based on evidence from color-adaptation experiments and the linguistic observation of certain color names.\nThe opponent-color theory suggests that the way we perceive color is controlled by 3 opposing systems (or channels) in our vision:\n\nRed-Green\nBlue-Yellow\nBlack-White\n\nInterestingly, the color models associated with the opponent-color theory have a cylindrical geometry instead of the cubic space of RGB.\nMore important, the main practical tools that emanate from this color theory are 1) the famous color wheel, and 2) the color-picker devices.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nExplain the Color-Opponent theory of color vision.\nDescribe what color models are typically used in color-picker tools.\nExplain the color wheel.\nName at least three different color schemes derived from the color wheel, and what characterizes them.\n\n\n\n\n🌠 Slides\nOpponent-Color Theory (google slides)\nCylindric Color Modelx (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "5) Specifying Colors II"
+    ]
+  },
+  {
+    "objectID": "units/unit06.html",
+    "href": "units/unit06.html",
+    "title": "6) Using Color",
+    "section": "",
+    "text": "📋 About\nIn addition to color models (and their spaces), another important aspect of color has to do with its actual use when making graphics.\nRecall that making graphics, conceptually speaking, is basically mapping data to geometric objects and their visual properties. One important property is color. Consequently we need to spend time talking about encoding data with color. Depending on the type of variables we are wroking with, and their associated measurement scales, colors can be used to encode such values. Therefore, we need to discuss which kinds of colors are more appropriate for encoding which types of variables.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nUnderstand the default behavior of ggplot when a variable is mapped to a color attribute.\nIndicate what color scale ggplot uses when you map a logical variable.\nIndicate what color scale ggplot uses when you map an integer variable.\nIndicate what color scale ggplot uses when you map a factor variable.\nIndicate what color scale ggplot uses when you map a double variable.\n\n\n\n\n🌠 Slides\nColor Pickers, Color Wheel, and Color Schemes (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "6) Using Color"
+    ]
+  },
+  {
+    "objectID": "units/unit09.html",
+    "href": "units/unit09.html",
+    "title": "9) TBA",
+    "section": "",
+    "text": "📋 About\nTBD\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nGoal 1.\nGoal 2.\nGoal 3.\n\n\n\n\n🌠 Slides\nTBA (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "9) TBA"
+    ]
+  },
+  {
+    "objectID": "syllabus.html",
+    "href": "syllabus.html",
+    "title": "Syllabus",
+    "section": "",
+    "text": "This is an introductory course to the principles of data visualization and their applications with R. Topics include:\n\nRole of graphics in a data analysis project;\nGrammar of graphics and its implementation with ggplot2;\nUse of analytical patterns/tasks to choose the right kind of graphic;\nUnderstand common color models and their relationship to human vision;\nUse of color with tools such as the color wheel, color schemes, color pickers, and color palettes;\nDesigning principles (e.g. data-to-ink ratio, good practices, visual perception);\nAssessment of graphics (what makes a graphic good);\nAnimated and interactive graphics.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#description",
+    "href": "syllabus.html#description",
+    "title": "Syllabus",
+    "section": "",
+    "text": "This is an introductory course to the principles of data visualization and their applications with R. Topics include:\n\nRole of graphics in a data analysis project;\nGrammar of graphics and its implementation with ggplot2;\nUse of analytical patterns/tasks to choose the right kind of graphic;\nUnderstand common color models and their relationship to human vision;\nUse of color with tools such as the color wheel, color schemes, color pickers, and color palettes;\nDesigning principles (e.g. data-to-ink ratio, good practices, visual perception);\nAssessment of graphics (what makes a graphic good);\nAnimated and interactive graphics.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#learning-outcomes",
+    "href": "syllabus.html#learning-outcomes",
+    "title": "Syllabus",
+    "section": "🎯 Learning Outcomes",
+    "text": "🎯 Learning Outcomes\nAt the end of the course students will be able to:\n\nExplain the importance/need of visualizing data.\nDescribe the framework of the grammar of graphics for creating plots.\nUse functions from ggplot2 and other packages for making graphics in R.\nSpecify colors through the use of a color model, and its hexadecimal syntax.\nDemonstrate an adequate encoding of data with color.\nRecognize color schemes when inspecting a graphic.\nList five or more of the analytical patterns/tasks (proposed by Stephen Few) for choosing the right graphic.\nApply and/or suggest changes that increase the data-to-ink ratio of a graphic.\nAssess the effectiveness of a graphic intended for reporting/communicating purposes.\nProduce animated charts as well as graphics with interactive elements.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#ℹ-prerequisites",
+    "href": "syllabus.html#ℹ-prerequisites",
+    "title": "Syllabus",
+    "section": "ℹ️ Prerequisites",
+    "text": "ℹ️ Prerequisites\nBecause our main computational tool is R (and RStudio), it is desirable to have taken a course in which you got an introduction to R (e.g. STAT 20, 33A, 33B, 133; PB HLTH 142). It is also nice to have some previous experience analyzing data. Being concurrently enrolled in these classes is also acceptable.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#methods-of-instruction",
+    "href": "syllabus.html#methods-of-instruction",
+    "title": "Syllabus",
+    "section": "🎓 Methods of Instruction",
+    "text": "🎓 Methods of Instruction\nWe will be using a combination of materials such as slides, tutorials, sample scripts, reading assignments, live demos, and chalk-and-talk. In-class attendance is mandatory. The main computational tool will be the computing and programming environment R. The main workbench will be the IDE RStudio.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#textbooks",
+    "href": "syllabus.html#textbooks",
+    "title": "Syllabus",
+    "section": "📚 Textbooks",
+    "text": "📚 Textbooks\nThe following books are not required, but will be referenced throughout the course for slides, assignments, and more. They can all be found online:\n\nData Visualization by K. Healy\nGeocomputation with R by Lovelace, J. Nowosad, and J. Muenchow.\nNow You See It: Simple Visualization Techniques for Quantitative Analysis by S. Few",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#assignments---homeworks",
+    "href": "syllabus.html#assignments---homeworks",
+    "title": "Syllabus",
+    "section": "📁 Assignments - Homeworks",
+    "text": "📁 Assignments - Homeworks\nHomework assignments will give the students a platform to demonstrate and reinforce concepts covered during lectures.\nHWs will generally be assigned every week.\nYou will submit your homework to Gradescope: typically your source file (qmd file), and the produced output (html doc).\nYou must write your own answers (using your own words, and your coding style—see Academic Honesty policy below).",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#readings",
+    "href": "syllabus.html#readings",
+    "title": "Syllabus",
+    "section": "📖 Readings",
+    "text": "📖 Readings\nThere will also be weekly readings, mostly consisting of articles from The New York Times.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#attendance",
+    "href": "syllabus.html#attendance",
+    "title": "Syllabus",
+    "section": "📆 Attendance",
+    "text": "📆 Attendance\nAttendance will be taken daily. In case of emergency, contact instructors for excused absences. You will still be expected to complete the class work from that date and email the instructors your work.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#learning-cooperatively",
+    "href": "syllabus.html#learning-cooperatively",
+    "title": "Syllabus",
+    "section": "🏫 Learning Cooperatively",
+    "text": "🏫 Learning Cooperatively\nWith the obvious exception of quizzes, we encourage you to discuss all of the course activities with your friends and classmates as you are working on them. You will definitely learn more in this class if you work with others than if you do not. Ask questions, answer questions, and share ideas liberally.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#academic-honesty",
+    "href": "syllabus.html#academic-honesty",
+    "title": "Syllabus",
+    "section": "☝️ Academic Honesty",
+    "text": "☝️ Academic Honesty\nCooperation has a limit, however. You should not share your code or answers directly with other students. Doing so doesn’t help them; it just sets them up for trouble. Feel free to discuss approaches to the problems with others, but you must write your own solutions. Please complete your own work and keep it to yourself. If you suspect other people may be plagiarizing you, let us know ASAP. For more information please read the Honor Code Guide for Syllabi.\nWe expect you to do your own work and to uphold the standards of intellectual integrity. Collaborating on homework is fine and I encourage you to work together—but copying is not, nor is having somebody else submit assignments for you. Cheating will not be tolerated. Anyone found cheating will receive an NP grade and will be reported to the Center for the Student Conduct).\nIf you are having trouble with an assignment or studying for an exam, or if you are uncertain about permissible and impermissible conduct or collaboration, please come see me with your questions. Rather than copying someone else’s work, ask for help. You are not alone in this course! If you invest the time to learn the material and complete the projects, you won’t need to copy any answers.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#special-accommodations",
+    "href": "syllabus.html#special-accommodations",
+    "title": "Syllabus",
+    "section": "🚸 Special Accommodations",
+    "text": "🚸 Special Accommodations\nStudents needing accommodations for any physical, psychological, or learning disability, should speak with me during the first two weeks of the semester, either after or during class and see http://dsp.berkeley.edu to learn about Berkeley’s policy.\nIf you are a DSP student, please contact me as soon as possible so that we can work out acceptable accommodations.\nFor relevant DSP accommodations that provide occasional extensions on assignments, we may provide a two-day extension as long as you contact us before the assignment is due. More details about these considerations may be discussed with the DSP staff.\nIf you are an athlete or Cal band member, please check your calendar. Do not take the class if you are not available to attend 90% of classes.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#safe-and-inclusive-environment",
+    "href": "syllabus.html#safe-and-inclusive-environment",
+    "title": "Syllabus",
+    "section": "🌻 Safe and Inclusive Environment",
+    "text": "🌻 Safe and Inclusive Environment\nWhenever a faculty member, staff member, post-doc, or instructor is responsible for the supervision of a student, a personal relationship between them of a romantic or sexual nature, even if consensual, is against university policy. Any such relationship jeopardizes the integrity of the educational process.\nAlthough faculty and staff can act as excellent resources for students, you should be aware that they are required to report any violations of this campus policy. If you wish to have a confidential discussion on matters related to this policy, you may contact the Confidential Care Advocates on campus for support related to counseling or sensitive issues. Appointments can be made by calling (510) 642-1988.\nThe classroom should be a safe and inclusive environment for everyone. The Office for the Prevention of Harassment and Discrimination (OPHD) is responsible for ensuring the University provides an environment for faculty, staff and students that is free from discrimination and harassment on the basis of categories including race, color, national origin, age, sex, gender, gender identity, and sexual orientation. Questions or concerns? Call (510) 643-7985, email ask_ophd@berkeley.edu, or go to http://survivorsupport.berkeley.edu.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "units/1-intro/slides.html#before-the-quiz",
+    "href": "units/1-intro/slides.html#before-the-quiz",
+    "title": "Quiz",
+    "section": "Before the Quiz",
+    "text": "Before the Quiz\n\nTake a photo of your cheat sheet if you want it.\n🧹 Clear your desk of everything except a pen/pencil and your cheat sheet.\n🧢 Remove hats, hoods, and sunglasses.\n📱 All electronic devices (laptop, phone, airbuds, smart watch) should be remain in your bag for the entire class period.\nSpread out as much as possible."
+  },
+  {
+    "objectID": "units/1-intro/slides.html#individual-quiz",
+    "href": "units/1-intro/slides.html#individual-quiz",
+    "title": "Quiz",
+    "section": "Individual Quiz",
+    "text": "Individual Quiz\n\n\n\n−+\n25:00\n\n\n\n\n\n\nWhen you get a quiz, cover it with your cheat sheet and do not begin.\nWrite your name on both pages.\n⌛If you finish early, cover it with your cheat sheet.\nIf you need to use the bathroom, bring phone and quiz to the front of the class.\n\n\n\n⌛If you finish early, please hold on to your quiz and wait.\nKeep your eyes on your own quiz.\n❗You must stop writing when time is called or risk a 0.\n\n\nGood luck! 🍀"
+  },
+  {
+    "objectID": "units/1-intro/slides.html#group-quiz",
+    "href": "units/1-intro/slides.html#group-quiz",
+    "title": "Quiz",
+    "section": "Group Quiz",
+    "text": "Group Quiz\n\n\n\n−+\n15:00\n\n\n\n\n\n\nForm groups of 3 people, then ONE person raise your hand (to get your quiz).\nBe sure to write ALL group members names on the quiz on both pages.\nIf you find yourself without a group, come to the front of class and we’ll help you form one.\n\n\n\nYour can start when you get your quiz.\nWhen done, bring your quiz and everyone’s cheat sheets to a tutor or me. Then please leave the room quietly.\n\n\nGood luck! 🍀"
+  },
+  {
+    "objectID": "index.html#demo-slides",
+    "href": "index.html#demo-slides",
+    "title": "Principles of Data Visualization",
+    "section": "Demo Slides",
+    "text": "Demo Slides\n\nQuiz slides",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "units/2-grammar-graphics/unit02.html",
+    "href": "units/2-grammar-graphics/unit02.html",
+    "title": "2) Grammar of Graphics I",
+    "section": "",
+    "text": "📋 About\nIn this unit you’ll get introduced to the \"ggplot2\" system for making graphics.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nProduce simple exploratory graphics with functions from \"ggplot2\".\nDescribe the notion of “layers” and how to use them for making a graphic with \"ggplot2\".\nExplain the difference between mappings and settings.\nDescribe the purpose of the aesthetic mapping function aes().\n\n\n\n\n🌠 Slides\nA Grammar of Graphics (google slides)\n\n\n\n💻 Code\nBasic graphics with \"ggplot2\"\n\nqmd notebook file\nhtml file\n\n\n\n\n📖 Assignment\nReading: The Age That Women Have Babies: How a Gap Divides America by Quoctrung Bui and Claire Cain Miller (Aug-4, 2018, New York Times)\nhttps://www.nytimes.com/interactive/2018/08/04/upshot/up-birth-age-gap.html"
+  },
+  {
+    "objectID": "units/6-using-color/unit06.html",
+    "href": "units/6-using-color/unit06.html",
+    "title": "6) Using Color",
+    "section": "",
+    "text": "📋 About\nIn addition to color models (and their spaces), another important aspect of color has to do with its actual use when making graphics.\nRecall that making graphics, conceptually speaking, is basically mapping data to geometric objects and their visual properties. One important property is color. Consequently we need to spend time talking about encoding data with color. Depending on the type of variables we are wroking with, and their associated measurement scales, colors can be used to encode such values. Therefore, we need to discuss which kinds of colors are more appropriate for encoding which types of variables.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nUnderstand the default behavior of ggplot when a variable is mapped to a color attribute.\nIndicate what color scale ggplot uses when you map a logical variable.\nIndicate what color scale ggplot uses when you map an integer variable.\nIndicate what color scale ggplot uses when you map a factor variable.\nIndicate what color scale ggplot uses when you map a double variable.\n\n\n\n\n🌠 Slides\nColor Pickers, Color Wheel, and Color Schemes (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA"
+  },
+  {
+    "objectID": "units/5-opponent/unit05.html",
+    "href": "units/5-opponent/unit05.html",
+    "title": "5) Specifying Colors II",
+    "section": "",
+    "text": "📖 About\nLast time we learned about the Trichromatic theory for color vision, and the associated RGB color model and its cubic geometric representation. While the RGB model has very interesting mathematical properties, it does not provide a natural/intuitive way to think about color.\nIn this unit, we discuss another theory for color vision: the so-called Color-Opponent theory. This alternative framework was originally proposed by Karl Ewald Hering in 1892, based on evidence from color-adaptation experiments and the linguistic observation of certain color names.\nThe opponent-color theory suggests that the way we perceive color is controlled by 3 opposing systems (or channels) in our vision:\n\nRed-Green\nBlue-Yellow\nBlack-White\n\nInterestingly, the color models associated with the opponent-color theory have a cylindrical geometry instead of the cubic space of RGB.\nMore important, the main practical tools that emanate from this color theory are 1) the famous color wheel, and 2) the color-picker devices.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nExplain the Color-Opponent theory of color vision.\nDescribe what color models are typically used in color-picker tools.\nExplain the color wheel.\nName at least three different color schemes derived from the color wheel, and what characterizes them.\n\n\n\n\n🌠 Slides\nOpponent-Color Theory (google slides)\nCylindric Color Modelx (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA"
+  },
+  {
+    "objectID": "units/10-maps2/unit10.html",
+    "href": "units/10-maps2/unit10.html",
+    "title": "10) Maps II",
+    "section": "",
+    "text": "📋 About\nTBD\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nGoal 1.\nGoal 2.\nGoal 3.\n\n\n\n\n🌠 Slides\nTBA (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "10) Maps II"
+    ]
+  },
+  {
+    "objectID": "units/9-maps1/unit09.html",
+    "href": "units/9-maps1/unit09.html",
+    "title": "9) Maps I",
+    "section": "",
+    "text": "📋 About\nTBD\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nGoal 1.\nGoal 2.\nGoal 3.\n\n\n\n\n🌠 Slides\nTBA (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA",
+    "crumbs": [
+      "Units",
+      "9) Maps I"
+    ]
+  },
+  {
+    "objectID": "units/1-intro/unit01.html",
+    "href": "units/1-intro/unit01.html",
+    "title": "1) Surrounded by Graphics",
+    "section": "",
+    "text": "📋 About\nIn this unit, we review an assortment of data visualizations that we may get exposed to—almost—on a daily basis.\nWe’ll describe the type of graphics, introduce some basic vocabulary, talk about the types of variables visually encoded. Also, you’ll have the opportunity to look for a handful of data visualizations about your data.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nFamiliarize yourself with the vocabulary of graphical elements (e.g. geoms, labels, annotations, grid lines, axes, tick marks, facets, etc).\nThink about the structure of a hypothetical data table behind a given graphic.\nIdentify the type of variable(s) visually encoded in a graphic (e.g. quantitative, qualitative).\n\n\n\n\n🌠 Slides\nBasic examples, graphics vocabulary (google slides)\n\n\n\n💻 Code\nGetting started with \"ggplot2\"\n\nqmd notebook file\nhtml file\n\n\n\n\n📖 Assignment\nHW 1\nReading: The Age That Women Have Babies: How a Gap Divides America by Quoctrung Bui and Claire Cain Miller (Aug-4, 2018, New York Times)\nhttps://www.nytimes.com/interactive/2018/08/04/upshot/up-birth-age-gap.html"
+  },
+  {
+    "objectID": "units/3-data-types/unit03.html",
+    "href": "units/3-data-types/unit03.html",
+    "title": "3) Grammar of Graphics II",
+    "section": "",
+    "text": "📋 About\nIn this unit you’ll get introduced to the \"ggplot2\" system for making graphics.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nProduce simple exploratory graphics with functions from \"ggplot2\".\nDescribe the notion of “layers” and how to use them for making a graphic with \"ggplot2\".\nExplain the difference between mappings and settings.\nDescribe the purpose of the aesthetic mapping function aes().\n\n\n\n\n🌠 Slides\nA Grammar of Graphics (google slides)\n\n\n\n💻 Code\nBasic graphics with \"ggplot2\"\n\nqmd notebook file\nhtml file\n\n\n\n\n📖 Assignment\nReading: The Age That Women Have Babies: How a Gap Divides America by Quoctrung Bui and Claire Cain Miller (Aug-4, 2018, New York Times)\nhttps://www.nytimes.com/interactive/2018/08/04/upshot/up-birth-age-gap.html"
+  },
+  {
+    "objectID": "units/4-trichromatic/unit04.html",
+    "href": "units/4-trichromatic/unit04.html",
+    "title": "4) Specifying Colors I",
+    "section": "",
+    "text": "📖 About\nA big aspect of any visual display has to do with color, which involves two major aspects:\n\nSpecification of colors, and\nUse of colors (encoding data with color).\n\nIn this unit and the next one, we’ll talk about how can we specify—in a computational sense—a certain color. In other words: How do we tell a computer program what kind of color we want to use? The answer to this question is given by Color Models, and their associated color spaces (or geometric volumes).\nThe topic of this unit is the so-called RGB (Red-Green-Blue) Color Model. Also, we describe the geometric space of such color model, as well as the use of hexadecimal notation for expressing RGB values.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nExplain the Trichromatic theory of color vision.\nExplain how to specify colors under the RGB color model.\nDescribe the geometric space associated to the RGB model.\nIndicate how to use hexadecimal notation to express RGB values.\nDescribe what the alpha value (or alpha channel) is used for.\n\n\n\n\n🌠 Slides\nTrichromatic Theory (google slides)\nRGB Color Model (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA"
+  },
+  {
+    "objectID": "units/8-design2/unit08.html",
+    "href": "units/8-design2/unit08.html",
+    "title": "8) Design II",
+    "section": "",
+    "text": "📋 About\nTBD\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nGoal 1.\nGoal 2.\nGoal 3.\n\n\n\n\n🌠 Slides\nAnalytical Patterns (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA"
+  },
+  {
+    "objectID": "units/7-design1/unit07.html",
+    "href": "units/7-design1/unit07.html",
+    "title": "7) Design I",
+    "section": "",
+    "text": "📖 About\nWhat things should you pay attention when looking at a graphic?\nHow can you make a graphic less distracting from the data being represented?\nIn this unit we talk about the so-called Data-Ink ratio (proposed by Edward Tufte) which is the proportion of ink (or pixels) that is used to present actual data compared to the total amount of ink (or pixels) used in the entire display.\n\n\n\n🎯 Objectives\nAt the end of this unit you will be able to:\n\nExplain the concept of Data-to-Ink ratio\nBe able to suggest modifications for increasing the data-ink ratio in a graphic\n\n\n\n\n🌠 Slides\nData-Ink Ratio (google slides)\n\n\n\n💻 Code\nTBA\n\n\n\n📖 Assignment\nTBA"
+  }
+]
