@@ -1,8 +1,7 @@
 # Principles of Data Visualization
 
 This repository contains a Quarto-based website for the DeCal course 
-__Principles of Data Visualization__ Fall-2024 edition. You can see 
-a preview of it at: <https://dataviz.quarto.pub/fall-2024/>.
+__Principles of Data Visualization__ Spring-2026 edition.
 
 
 
